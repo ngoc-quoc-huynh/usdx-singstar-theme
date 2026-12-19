@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>SingStar theme icon</title>
+  <defs>
+    <linearGradient id="base" x1="0" y1="100" x2="0" y2="924" gradientUnits="userSpaceOnUse"><stop stop-color="#23204f"/><stop offset="1" stop-color="#0b0c20"/></linearGradient>
+    <radialGradient id="plum" cx="230" cy="200" r="620" gradientUnits="userSpaceOnUse"><stop stop-color="#8a1c6e" stop-opacity=".85"/><stop offset="1" stop-color="#a3207c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="teal" cx="850" cy="900" r="560" gradientUnits="userSpaceOnUse"><stop stop-color="#158ba3" stop-opacity=".95"/><stop offset="1" stop-color="#158ba3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="neon" x1="330" y1="220" x2="690" y2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#ff4fa3"/><stop offset=".35" stop-color="#ff3d9a"/><stop offset="1" stop-color="#8a63ff"/></linearGradient>
+    <clipPath id="tile"><rect x="100" y="100" width="824" height="824" rx="186"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#base)"/>
+    <rect x="100" y="100" width="824" height="824" fill="url(#plum)"/>
+    <rect x="100" y="100" width="824" height="824" fill="url(#teal)"/>
+    <g fill="none" stroke-width="7" stroke-linecap="round">
+      <path d="M100 640C270 540 400 560 540 650S800 760 924 650" stroke="#fff" stroke-opacity=".22"/>
+      <path d="M100 695C270 595 400 615 540 705S800 815 924 705" stroke="#2fd6e6" stroke-opacity=".5"/>
+      <path d="M100 750C270 650 400 670 540 760S800 870 924 760" stroke="#ff3d9a" stroke-opacity=".45"/>
+    </g>
+  </g>
+  <rect x="103" y="103" width="818" height="818" rx="183" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="6"/>
+  <g fill="none" stroke="#fff" stroke-width="54" stroke-linecap="round"><path d="M296 476a216 216 0 0 0 432 0M512 692V800"/></g>
+  <rect x="382" y="206" width="260" height="396" rx="130" fill="url(#neon)"/>
+  <path d="M512.0 270.0L536.1 318.8L590.0 326.7L551.0 364.7L560.2 418.3L512.0 393.0L463.8 418.3L473.0 364.7L434.0 326.7L487.9 318.8Z" fill="#fff" stroke="#fff" stroke-width="22" stroke-linejoin="round"/>
+</svg>

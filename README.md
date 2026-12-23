@@ -1,19 +1,12 @@
 # SingStar Theme for UltraStar Deluxe
 
-A SingStar-inspired theme for [UltraStar Deluxe (USDX)](https://github.com/UltraStar-Deluxe/USDX).
+<p align="center">
+  <img src="icon/icon.svg" alt="SingStar theme app icon" width="128" />
+</p>
 
-## Install
-
-<img src="icon/icon.svg" alt="SingStar theme app icon" width="128" />
-
-### Windows
-
-Run `install.bat`, then start the game with the new **UltraStar Deluxe** desktop shortcut.
-
-### Manual
-
-Copy `SingStar.ini` and the `SingStar/` folder into the game's `themes` directory. In the USDX source tree, this is
-`game/themes/`. Then start the game and choose **Options → Themes → SingStar**.
+<p align="center">
+  A SingStar-inspired theme for <a href="https://github.com/UltraStar-Deluxe/USDX">UltraStar Deluxe (USDX)</a>.
+</p>
 
 ## Showcase
 
@@ -27,3 +20,13 @@ Copy `SingStar.ini` and the `SingStar/` folder into the game's `themes` director
   <img src="screenshots/score-screen.webp" alt="Song score screen" width="49%" />
 </p>
 
+## Install
+
+### Windows
+
+Run `install.bat`, then start the game with the new **UltraStar Deluxe** desktop shortcut.
+
+### Manual
+
+Copy `SingStar.ini` and the `SingStar/` folder into the game's `themes` directory. In the USDX source tree, this is
+`game/themes/`. Then start the game and choose **Options → Themes → SingStar**.

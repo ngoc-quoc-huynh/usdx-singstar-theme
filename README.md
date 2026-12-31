@@ -24,7 +24,12 @@
 
 ### Windows
 
-Run `install.bat`, then start the game with the new **UltraStar Deluxe** desktop shortcut.
+1. Download the ZIP and extract all of it.
+2. Close the game and run `install.bat`.
+3. Start the game with the new **UltraStar Deluxe** desktop shortcut.
+
+The installer finds UltraStar Deluxe in `Program Files`, `Program Files (x86)` and `AppData`. If Windows asks for
+permission, allow it: versions before 2026.10 need the theme in the program folder.
 
 ### Manual
 

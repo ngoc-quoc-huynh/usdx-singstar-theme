@@ -35,3 +35,6 @@ permission, allow it: versions before 2026.10 need the theme in the program fold
 
 Copy `SingStar.ini` and the `SingStar/` folder into the game's `themes` directory. In the USDX source tree, this is
 `game/themes/`. Then start the game and choose **Options → Themes → SingStar**.
+
+The theme is designed for 16:9 screens. It also runs on other formats, but the song covers do not match their frames
+exactly there.
